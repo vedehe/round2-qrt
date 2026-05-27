@@ -2,4 +2,8 @@ pandas
 numpy
 joblib
 plotly
+matplotlib
 tqdm
+yfinance
+paramiko
+pyarrow

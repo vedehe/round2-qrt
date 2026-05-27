@@ -1,0 +1,46 @@
+[2026-05-10 16:50:01 IST]  ============================================================
+[2026-05-10 16:50:01 IST]  QRT Smart Upload — circuit-breaker check
+[2026-05-10 16:50:01 IST]  ============================================================
+[2026-05-10 16:50:01 IST]  Loading recent P&L history…
+[2026-05-10 16:50:01 IST]    Fetching 20 tickers for P&L history…
+[2026-05-10 16:50:11 IST]    Yesterday P&L  : -1.40%
+[2026-05-10 16:50:11 IST]    5-day cumulative : -6.57%
+[2026-05-10 16:50:11 IST]    Consecutive losses : 5
+[2026-05-10 16:50:11 IST]  
+🛑  SKIP: 5 consecutive losing days. Pausing for 1 day to let the market settle.
+[2026-05-10 16:50:11 IST]    Run with --force to override.
+
+[2026-05-18 12:10:17 IST]  ============================================================
+[2026-05-18 12:10:17 IST]  QRT Smart Upload — circuit-breaker check
+[2026-05-18 12:10:17 IST]  ============================================================
+[2026-05-18 12:10:17 IST]  Loading recent P&L history…
+[2026-05-18 12:10:17 IST]    Fetching 19 tickers for P&L history…
+[2026-05-18 12:10:22 IST]    Yesterday P&L  : -0.24%
+[2026-05-18 12:10:22 IST]    5-day cumulative : -2.25%
+[2026-05-18 12:10:22 IST]    Consecutive losses : 5
+[2026-05-18 12:10:22 IST]  
+⚠  Circuit breaker would have fired: 5 consecutive losing days. Pausing for 1 day to let the market settle.
+[2026-05-18 12:10:22 IST]    --force override active — uploading anyway.
+
+[2026-05-18 12:10:22 IST]  Running: /Users/vaideheedongre/Desktop/qrtproject/qrtphase2/phase2_qrt_challenge/.venv/bin/python /Users/vaideheedongre/Desktop/qrtproject/qrtphase2/phase2_qrt_challenge/scripts/strategy_runner.py --tickers 50 --upload
+
+[2026-05-18 12:16:24 IST]  
+✓ Strategy run complete.
+[2026-05-18 12:16:24 IST]  ============================================================
+
+[2026-05-18 15:29:57 IST]  ============================================================
+[2026-05-18 15:29:57 IST]  QRT Smart Upload — circuit-breaker check
+[2026-05-18 15:29:57 IST]  ============================================================
+[2026-05-18 15:29:57 IST]  Loading recent P&L history…
+[2026-05-18 15:29:57 IST]    Yesterday P&L  : -0.24%
+[2026-05-18 15:29:57 IST]    5-day cumulative : -0.24%
+[2026-05-18 15:29:57 IST]    Consecutive losses : 1
+[2026-05-18 15:29:57 IST]  
+✅  All checks passed — uploading.
+
+[2026-05-18 15:29:57 IST]  Running: /Users/vaideheedongre/Desktop/qrtproject/qrtphase2/phase2_qrt_challenge/.venv/bin/python /Users/vaideheedongre/Desktop/qrtproject/qrtphase2/phase2_qrt_challenge/scripts/strategy_runner.py --tickers 50 --upload
+
+[2026-05-18 15:30:44 IST]  
+✓ Strategy run complete.
+[2026-05-18 15:30:44 IST]  ============================================================
+
